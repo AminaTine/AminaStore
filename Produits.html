@@ -64,23 +64,7 @@
             <img class="arrièreplan" src="images/arrière plan page produit2.png" >
             <img class="arrièreplan" src="images/arrière plan page produit3.png" >
             </div>
-            <script>
-                var myIndex = 0;
-                carousel();
-                
-                function carousel() {
-                  var i;
-                  var x = document.getElementsByClassName("arrièreplan");
-                  for (i = 0; i < x.length; i++) {
-                    x[i].style.display = "none";  
-                  }
-                  myIndex++;
-                  if (myIndex > x.length) {myIndex = 1}    
-                  x[myIndex-1].style.display = "block";  
-                  setTimeout(carousel, 2000); // Change image tout les 2 seconds
-                }
-                
-        </script>  
+            
       
         <div class="titre">
         <h1>Produits en Vedette</h1>
@@ -162,5 +146,6 @@
 
 
         </header>
+<script src="/dist/app.js"></script>
 </body>
 </html>
